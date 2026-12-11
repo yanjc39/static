@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>订婚仪式主持稿 · 燕先生 &amp; 苗女士</title>
+<script src="https://aisearch-task.bj.bcebos.com/static/tailwindcss-3.4.17.js"></script>
+<style>
+:root{
+  --wine:#A62B4B;
+  --wine-d:#7E1E38;
+  --wine-dd:#5E1226;
+  --gold:#C9A227;
+  --gold-l:#E4D2A6;
+  --cream:#FBF6EC;
+  --paper:#FFFDF8;
+  --ink:#332E2F;
+  --ink-2:#6B5F5C;
+  --fs:16px;
+  --font-display:'STZhongsong','Songti SC','STSong','SimSun',serif;
+  --font-body:'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Hiragino Sans GB',sans-serif;
+  --font-latin:Georgia,'Times New Roman',serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  color:var(--ink);
+  background-color:#FDFAF4;
+  background-image:
+    radial-gradient(58rem 38rem at 12% -8%, rgba(166,43,75,.08), transparent 62%),
+    radial-gradient(48rem 34rem at 102% 4%, rgba(201,162,39,.14), transparent 58%),
+    radial-gradient(46rem 32rem at 50% 104%, rgba(166,43,75,.06), transparent 62%);
+  background-attachment:fixed;
+}
+body.reading{--fs:18.5px}
+p,figure,ul,ol,li,h1,h2,h3{margin:0;padding:0}
+ul,ol{list-style:none}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+
+.page{max-width:1180px;margin:0 auto;padding:26px 20px 52px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 22px 48px -22px rgba(90,20,40,.5)}
+.hero-bg{
+  position:absolute;inset:0;background-color:var(--wine-dd);
+  background-image:
+    linear-gradient(180deg, rgba(74,12,30,.74) 0%, rgba(58,8,24,.88) 100%),
+    url('http://img0.baidu.com/it/u=1532128614,2488886879&fm=253&fmt=auto&app=138&f=JPEG?w=1142&h=800');
+  background-size:cover;background-position:center;
+}
+.hero-inner{position:relative;padding:46px 26px 40px;text-align:center;color:#FDF3E3}
+.hero::after{content:'';position:absolute;inset:11px;border:1px solid rgba(228,210,166,.45);border-radius:12px;pointer-events:none}
+.hero-latin{
+  font-family:var(--font-latin);font-size:12px;letter-spacing:.42em;text-transform:uppercase;
+  color:rgba(228,210,166,.92);animation:rise .6s cubic-bezier(.2,.8,.2,1) both;
+}
+.hero-title{
+  font-family:var(--font-display);font-weight:700;letter-spacing:.05em;
+  font-size:clamp(30px,6vw,54px);line-height:1.16;margin-top:14px;color:#FFF8EC;
+  text-shadow:0 3px 20px rgba(0,0,0,.42);animation:rise .6s cubic-bezier(.2,.8,.2,1) .06s both;
+}
+.hero-sub{
+  margin-top:12px;font-size:clamp(15px,2.3vw,19px);letter-spacing:.2em;color:#F3DFB8;
+  animation:rise .6s cubic-bezier(.2,.8,.2,1) .12s both;
+}
+.hero-rule{width:96px;height:1px;margin:18px auto 0;background:linear-gradient(90deg,transparent,rgba(228,210,166,.95),transparent);animation:rise .6s cubic-bezier(.2,.8,.2,1) .18s both}
+.hero-meta{margin-top:14px;font-size:13.5px;letter-spacing:.1em;color:rgba(253,243,227,.82);animation:rise .6s cubic-bezier(.2,.8,.2,1) .24s both}
+
+/* ---------- 两栏 ---------- */
+.wrap{display:grid;grid-template-columns:1fr;gap:24px;margin-top:28px}
+@media (min-width:1024px){
+  .wrap{grid-template-columns:290px minmax(0,1fr);gap:32px;align-items:start}
+}
+.side{display:flex;flex-direction:column;gap:16px;min-width:0}
+@media (min-width:1024px){.side{position:sticky;top:20px}}
+
+.panel{
+  background:rgba(255,253,248,.94);border:1px solid rgba(201,162,39,.36);
+  border-radius:14px;padding:16px;box-shadow:0 12px 28px -26px rgba(90,20,40,.9);
+}
+.panel-head{font-size:12.5px;letter-spacing:.16em;color:#8A6A1F;text-transform:uppercase}
+.prog-num{display:flex;align-items:baseline;gap:3px;font-family:var(--font-latin);font-size:40px;line-height:1;color:var(--wine-d);margin:10px 0 12px}
+.prog-num i{font-style:normal;font-size:15px;color:var(--ink-2)}
+.prog-bar{height:8px;border-radius:999px;background:rgba(166,43,75,.13);overflow:hidden}
+.prog-bar span{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--wine));transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.prog-hint{margin-top:11px;font-size:12px;line-height:1.7;color:var(--ink-2)}
+.prog-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  font-family:inherit;font-size:13px;padding:8px 12px;border-radius:9px;cursor:pointer;
+  border:1px solid rgba(166,43,75,.3);background:#fff;color:var(--wine-d);
+  transition:background .2s,border-color .2s,color .2s,transform .12s;
+}
+.btn:hover{background:rgba(166,43,75,.08);border-color:rgba(166,43,75,.55)}
+.btn:active{transform:translateY(1px)}
+.btn--primary{background:linear-gradient(160deg,#B23454,#8B2340);border-color:transparent;color:#FFF4DE;font-weight:600;box-shadow:0 10px 20px -14px rgba(138,35,64,.95)}
+.btn--primary:hover{background:linear-gradient(160deg,#9E2E4B,#781D37);color:#FFF8EA;border-color:transparent}
+.btn[aria-pressed="true"]{background:linear-gradient(160deg,#D5B03A,#A4831A);border-color:transparent;color:#3A2E06;font-weight:700}
+
+.nav-list{display:flex;flex-direction:column;gap:2px;margin-top:10px}
+.nav-head{font-size:12.5px;letter-spacing:.16em;color:#8A6A1F;text-transform:uppercase}
+.nav-item{
+  display:flex;align-items:center;gap:9px;padding:8px 9px;border-radius:9px;
+  font-size:14px;color:var(--ink-2);border:1px solid transparent;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.nav-item:hover{background:rgba(166,43,75,.07);color:var(--wine-d)}
+.nav-idx{font-family:var(--font-display);font-size:13px;width:20px;text-align:center;color:var(--wine);flex-shrink:0}
+.nav-txt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nav-flag{width:14px;text-align:center;font-size:12px;color:rgba(107,95,92,.45);flex-shrink:0}
+.nav-flag::before{content:'○'}
+.nav-item.is-done .nav-flag::before{content:'✓';color:#2E7D4F;font-weight:700}
+.nav-item.is-active{background:rgba(166,43,75,.1);border-color:rgba(166,43,75,.34);color:var(--wine-d);font-weight:600}
+.nav-item.is-active .nav-idx{color:var(--gold)}
+.nav-item.is-active .nav-flag::before{color:var(--gold)}
+
+/* ---------- 流程时间轴 ---------- */
+.flow{position:relative;min-width:0}
+.flow::before{
+  content:'';position:absolute;left:25px;top:26px;bottom:26px;width:2px;border-radius:2px;
+  background:linear-gradient(180deg,rgba(201,162,39,.7),rgba(201,162,39,.16));
+}
+.stage{position:relative;padding-left:68px;margin-bottom:18px;scroll-margin-top:20px;animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
+.stage:nth-child(1){animation-delay:.03s}
+.stage:nth-child(2){animation-delay:.07s}
+.stage:nth-child(3){animation-delay:.11s}
+.stage:nth-child(4){animation-delay:.15s}
+.stage:nth-child(5){animation-delay:.19s}
+.stage:nth-child(6){animation-delay:.23s}
+.stage:nth-child(7){animation-delay:.27s}
+.stage:nth-child(8){animation-delay:.31s}
+.stage:nth-child(9){animation-delay:.35s}
+.stage:nth-child(10){animation-delay:.39s}
+
+.stage-num{
+  position:absolute;left:0;top:0;width:52px;height:52px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-display);font-size:21px;color:#F7E5C6;
+  background:linear-gradient(158deg,#B23454,#8B2340);
+  border:1px solid rgba(228,210,166,.85);
+  box-shadow:0 0 0 4px #FDFAF4,0 10px 20px -14px rgba(138,35,64,.95);
+  transition:background .3s;
+}
+.stage-card{
+  background:rgba(255,253,248,.96);border:1px solid rgba(201,162,39,.3);border-radius:14px;
+  overflow:hidden;box-shadow:0 14px 32px -28px rgba(90,20,40,.95);transition:border-color .3s,box-shadow .3s;
+}
+.stage-head{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:13px 16px;border-left:3px solid var(--wine);border-bottom:1px solid rgba(201,162,39,.26);
+  background:linear-gradient(90deg,rgba(166,43,75,.09),rgba(255,253,248,0));
+}
+.stage-title{font-family:var(--font-display);font-size:19px;font-weight:700;color:var(--wine-d);letter-spacing:.02em}
+.stage-tag{
+  font-size:12px;padding:3px 9px;border-radius:999px;
+  background:rgba(201,162,39,.16);color:#8A6A1F;border:1px solid rgba(201,162,39,.42);
+}
+.head-medal{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid rgba(201,162,39,.65);background:#F7EEDA}
+
+.tick{
+  position:relative;margin-left:auto;display:inline-flex;align-items:center;gap:7px;cursor:pointer;
+  font-size:12.5px;color:var(--ink-2);padding:5px 11px;border-radius:999px;
+  border:1px solid rgba(166,43,75,.3);background:rgba(255,255,255,.8);
+  transition:background .2s,border-color .2s,color .2s;
+}
+.tick:hover{background:rgba(166,43,75,.08)}
+.tick input{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tick-box{position:relative;width:16px;height:16px;border-radius:4px;border:1.5px solid rgba(166,43,75,.55);background:#fff;flex-shrink:0;transition:background .2s,border-color .2s}
+.tick input:checked + .tick-box{background:var(--wine);border-color:var(--wine)}
+.tick input:checked + .tick-box::after{content:'';position:absolute;left:4.5px;top:1px;width:4px;height:8px;border:solid #FFF3DC;border-width:0 2px 2px 0;transform:rotate(42deg)}
+.tick input:focus-visible + .tick-box{outline:2px solid var(--gold);outline-offset:2px}
+.stage.is-done .tick{border-color:rgba(46,125,79,.45);color:#2E7D4F;background:rgba(46,125,79,.07)}
+.stage.is-done .stage-num{background:linear-gradient(158deg,#D5B03A,#9C7A15);color:#FFF8EC}
+.stage.is-done .stage-card{border-color:rgba(201,162,39,.62)}
+
+/* 台词 */
+.script{
+  margin:15px 16px 16px;padding:14px 17px;border-left:3px solid rgba(166,43,75,.5);border-radius:0 10px 10px 0;
+  background:linear-gradient(90deg,rgba(251,246,236,.95),rgba(255,253,248,.5));
+}
+.script p{font-size:var(--fs);line-height:1.9;color:#332E2F;letter-spacing:.01em}
+.script p + p{margin-top:.72em}
+.script .hl{color:var(--wine-d);font-weight:700}
+
+/* 无台词的动作环节 */
+.action{
+  margin:15px 16px 16px;padding:16px;border:1px dashed rgba(166,43,75,.4);border-radius:10px;
+  background:rgba(251,246,236,.6);display:flex;align-items:center;gap:10px;color:var(--ink-2);font-size:14px;line-height:1.7;
+}
+.action i{width:9px;height:9px;border-radius:50%;background:var(--gold);flex-shrink:0;box-shadow:0 0 0 3px rgba(201,162,39,.22);font-style:normal}
+
+.split{display:grid;grid-template-columns:1fr;gap:14px;margin:15px 16px 16px}
+@media (min-width:768px){.split{grid-template-columns:minmax(0,1fr) 268px}}
+.split .action{margin:0}
+.media{margin:0;border:1px solid rgba(201,162,39,.45);border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#FBF6EC,#F3E7D2)}
+.media img{width:100%;height:212px;object-fit:cover}
+.media--contain img{object-fit:contain;padding:8px}
+.media figcaption{font-size:12px;letter-spacing:.08em;color:#8A7A62;text-align:center;padding:7px 10px;background:rgba(255,253,248,.92)}
+
+/* 颁奖卡片 */
+.awards{display:grid;grid-template-columns:1fr;gap:13px;margin:15px 16px 16px}
+@media (min-width:900px){.awards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.award{
+  position:relative;padding:15px 15px 14px;border:1px solid var(--gold-l);border-left:5px solid var(--wine);
+  border-radius:12px;background:linear-gradient(165deg,#FFFDF6,#FBF3E1);
+  box-shadow:0 14px 26px -26px rgba(90,20,40,.95);
+}
+.award-corner{position:absolute;top:10px;right:12px;font-family:var(--font-latin);font-size:10px;letter-spacing:.2em;color:rgba(201,162,39,.95)}
+.award-to{font-size:15px;color:var(--ink-2)}
+.award-to b{font-size:17px;color:var(--wine)}
+.award-text{margin-top:8px;font-size:15px;line-height:1.8;color:#3A3434}
+.award-title{
+  display:inline-block;margin-top:12px;padding:6px 12px;border-radius:8px;
+  font-family:var(--font-display);font-size:17px;font-weight:700;letter-spacing:.04em;color:#7E1E38;
+  background:linear-gradient(180deg,#FDF3DA,#F5E2B4);border:1px solid rgba(201,162,39,.62);
+}
+
+/* ---------- 结尾 ---------- */
+.outro{position:relative;margin-top:32px;border-radius:18px;overflow:hidden;box-shadow:0 22px 46px -24px rgba(90,20,40,.5)}
+.outro-bg{
+  position:absolute;inset:0;background-color:var(--wine-dd);
+  background-image:
+    linear-gradient(180deg,rgba(74,12,30,.82),rgba(58,8,24,.9)),
+    url('http://img0.baidu.com/it/u=1610713181,4011013327&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1185');
+  background-size:cover;background-position:center;
+}
+.outro-inner{position:relative;padding:32px 24px;text-align:center;color:#FDF3E3}
+.outro-latin{font-family:var(--font-latin);font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:rgba(228,210,166,.9)}
+.outro-title{font-family:var(--font-display);font-size:clamp(22px,3.4vw,30px);font-weight:700;letter-spacing:.22em;margin-top:12px;color:#FFF8EC}
+.outro-sub{margin-top:10px;font-size:13.5px;letter-spacing:.14em;color:rgba(253,243,227,.85)}
+.foot{margin-top:22px;text-align:center;font-size:13px;letter-spacing:.42em;color:var(--gold)}
+
+@keyframes rise{from{opacity:.92;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .hero-latin,.hero-title,.hero-sub,.hero-rule,.hero-meta,.stage{animation:none}
+  html{scroll-behavior:auto}
+}
+@media (max-width:640px){
+  .page{padding:16px 13px 40px}
+  .hero-inner{padding:34px 18px 30px}
+  .flow::before{left:16px}
+  .stage{padding-left:46px}
+  .stage-num{width:38px;height:38px;font-size:16px;box-shadow:0 0 0 3px #FDFAF4}
+  .stage-title{font-size:17px}
+  .tick{margin-left:0}
+}
+@media print{
+  body{background:#fff}
+  .side{display:none}
+  .wrap{display:block;margin-top:0}
+  .hero,.outro,.stage-card,.panel{box-shadow:none}
+  .stage{break-inside:avoid;animation:none}
+  .tick{display:none}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="hero-latin">Engagement&nbsp;&nbsp;Ceremony</p>
+      <h1 class="hero-title">订婚仪式主持稿</h1>
+      <p class="hero-sub">燕先生 · 苗女士</p>
+      <div class="hero-rule" aria-hidden="true"></div>
+      <p class="hero-meta">2026年12月17日 · 农历冬月初九</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+
+    <aside class="side">
+      <section class="panel">
+        <p class="panel-head">仪式进度 · 共十环节</p>
+        <div class="prog-num"><span id="doneNum">0</span><i>/ 10</i></div>
+        <div class="prog-bar" role="progressbar" aria-label="仪式进度" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progBar"><span id="doneBar"></span></div>
+        <p class="prog-hint">点击每个环节右上角的方框，即可标记该环节已进行。</p>
+        <div class="prog-tools">
+          <button type="button" class="btn btn--primary" id="readingBtn" aria-pressed="false">宣读模式</button>
+          <button type="button" class="btn" id="printBtn">打印</button>
+          <button type="button" class="btn" id="resetBtn">重置</button>
+        </div>
+      </section>
+
+      <nav class="panel" aria-label="流程导航">
+        <p class="nav-head">流程导航</p>
+        <ul class="nav-list">
+          <li><a class="nav-item is-active" href="#stage-1" data-nav="1" aria-current="true"><span class="nav-idx">一</span><span class="nav-txt">主持人开场</span><span class="nav-flag"></span></a></li>
+          <li><a class="nav-item" href="#stage-2" data-nav="2"><span class="nav-idx">二</span><span class="nav-txt">新人入场</span><span class="nav-flag"></span></a></li>
+          <li><a class="nav-item" href="#stage-3" data-nav="3"><span class="nav-idx">三</span><span class="nav-txt">请男方致辞</span><span class="nav-flag"></span></a></li>
+          <li><a class="nav-item" href="#stage-4" data-nav="4"><span class="nav-idx">四</span><span class="nav-txt">男方致辞</span><span class="nav-flag"></span></a></li>
+          <li><a class="nav-item" href="#stage-5" data-nav="5"><span class="nav-idx">五</span><span class="nav-txt">引出签订婚书</span><span class="nav-flag"></span></a></li>
+          <li><a class="nav-item" href="#stage-6" data-nav="6"><span class="nav-idx">六</span><span class="nav-txt">签订婚书</span><span class="nav-flag"></span></a></li>
+          <li><a class="nav-item" href="#stage-7" data-nav="7"><span class="nav-idx">七</span><span class="nav-txt">引出戴戒指</span><span class="nav-flag"></span></a></li>
+          <li><a class="nav-item" href="#stage-8" data-nav="8"><span class="nav-idx">八</span><span class="nav-txt">佩戴订婚戒指</span><span class="nav-flag"></span></a></li>
+          <li><a class="nav-item" href="#stage-9" data-nav="9"><span class="nav-idx">九</span><span class="nav-txt">颁奖 · 感谢父母</span><span class="nav-flag"></span></a></li>
+          <li><a class="nav-item" href="#stage-10" data-nav="10"><span class="nav-idx">十</span><span class="nav-txt">主持人结束语</span><span class="nav-flag"></span></a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="flow">
+
+      <article class="stage" id="stage-1" data-stage="1">
+        <div class="stage-num" aria-hidden="true">一</div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <h2 class="stage-title">主持人开场</h2>
+            <label class="tick"><input type="checkbox" data-tick="1"><span class="tick-box" aria-hidden="true"></span><span class="tick-txt">标记已进行</span></label>
+          </div>
+          <div class="script">
+            <p>各位长辈、各位亲朋好友，大家中午好！</p>
+            <p>吉日定良缘，喜气暖人心。今天是<strong class="hl">2026年12月17日</strong>，农历冬月初九，燕先生和苗女士的订婚仪式，<strong class="hl">现在正式开始</strong>。</p>
+            <p>我是今天的主持人，也是<strong class="hl">苗韵</strong>的堂妹。能站在这里见证从小一起长大的姐姐人生中重要的时刻，我心里无比高兴。对两位新人来说，今天也将是他们铭记的日子——他们将在各位至亲的见证下，把这份亲事正式定下来，一起跨进人生的新阶段。</p>
+            <p>今天大家聚在一起，不是一场普通的聚餐，而是两个相爱的年轻人把关系正式定下来，也是两个家庭因为这门缘分，从此走到了一起。</p>
+            <p>在这里，我代表两位新人和双方父母，向今天百忙之中赶来的每一位亲友，说一声最诚挚的欢迎和感谢。</p>
+            <p>接下来，让我们用最热烈的掌声，<strong class="hl">有请今天的两位主角登场！</strong></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="stage" id="stage-2" data-stage="2">
+        <div class="stage-num" aria-hidden="true">二</div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <h2 class="stage-title">新人入场</h2>
+            <label class="tick"><input type="checkbox" data-tick="2"><span class="tick-box" aria-hidden="true"></span><span class="tick-txt">标记已进行</span></label>
+          </div>
+          <div class="action"><i aria-hidden="true"></i>本环节为现场动作环节，无主持台词，两位新人在掌声中入场即可。</div>
+        </div>
+      </article>
+
+      <article class="stage" id="stage-3" data-stage="3">
+        <div class="stage-num" aria-hidden="true">三</div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <h2 class="stage-title">主持人请男方致辞</h2>
+            <label class="tick"><input type="checkbox" data-tick="3"><span class="tick-box" aria-hidden="true"></span><span class="tick-txt">标记已进行</span></label>
+          </div>
+          <div class="script">
+            <p>两位主角已经站到大家面前了。接下来，把时间交给<strong class="hl">燕先生</strong>——请他说几句，也让我们听听这份喜事里，他自己的心声。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="stage" id="stage-4" data-stage="4">
+        <div class="stage-num" aria-hidden="true">四</div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <h2 class="stage-title">男方致辞</h2>
+            <span class="stage-tag">说话人：燕俊丞</span>
+            <label class="tick"><input type="checkbox" data-tick="4"><span class="tick-box" aria-hidden="true"></span><span class="tick-txt">标记已进行</span></label>
+          </div>
+          <div class="action"><i aria-hidden="true"></i>本环节由男方致辞，主持人在此将话筒交给燕俊丞，静候发言即可。</div>
+        </div>
+      </article>
+
+      <article class="stage" id="stage-5" data-stage="5">
+        <div class="stage-num" aria-hidden="true">五</div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <h2 class="stage-title">主持人过渡，引出订婚书签订</h2>
+            <label class="tick"><input type="checkbox" data-tick="5"><span class="tick-box" aria-hidden="true"></span><span class="tick-txt">标记已进行</span></label>
+          </div>
+          <div class="script">
+            <p>谢谢准新郎的这番话，说得很实在。今天这门亲事，光当面表态还不够，还要落成字据——下面进行<strong class="hl">订婚书签订环节</strong>，有请两位新人签字，也请双方父母上前，一起为两个孩子做个见证。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="stage" id="stage-6" data-stage="6">
+        <div class="stage-num" aria-hidden="true">六</div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <h2 class="stage-title">签订婚书</h2>
+            <label class="tick"><input type="checkbox" data-tick="6"><span class="tick-box" aria-hidden="true"></span><span class="tick-txt">标记已进行</span></label>
+          </div>
+          <div class="split">
+            <div class="action"><i aria-hidden="true"></i>本环节为现场动作环节，无主持台词，两位新人签字、双方父母上前见证。</div>
+            <figure class="media">
+              <img src="http://img1.baidu.com/it/u=1815529422,3372354937&fm=253&fmt=auto&app=120&f=JPEG?w=1097&h=800" alt="中式婚书" loading="lazy">
+              <figcaption>婚书 · 字据为证</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="stage" id="stage-7" data-stage="7">
+        <div class="stage-num" aria-hidden="true">七</div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <h2 class="stage-title">主持人引出戴戒指</h2>
+            <label class="tick"><input type="checkbox" data-tick="7"><span class="tick-box" aria-hidden="true"></span><span class="tick-txt">标记已进行</span></label>
+          </div>
+          <div class="script">
+            <p>订婚书已经签署完毕。字据是见证，戒指是信物。接下来这个环节，要请准新郎亲手为<strong class="hl">苗韵</strong>戴上订婚戒指——这一枚戴上去，就是明明白白地告诉大家，<strong class="hl">今天两家人正式把这门亲事定下了</strong>。</p>
+            <p>有请！</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="stage" id="stage-8" data-stage="8">
+        <div class="stage-num" aria-hidden="true">八</div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <h2 class="stage-title">准新郎为准新娘佩戴订婚戒指</h2>
+            <label class="tick"><input type="checkbox" data-tick="8"><span class="tick-box" aria-hidden="true"></span><span class="tick-txt">标记已进行</span></label>
+          </div>
+          <div class="split">
+            <div class="action"><i aria-hidden="true"></i>本环节为现场动作环节，无主持台词，准新郎为准新娘戴好订婚戒指。</div>
+            <figure class="media media--contain">
+              <img src="http://img2.baidu.com/it/u=588961832,2779692234&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1067" alt="订婚戒指" loading="lazy">
+              <figcaption>订婚戒指 · 信物</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="stage" id="stage-9" data-stage="9">
+        <div class="stage-num" aria-hidden="true">九</div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <h2 class="stage-title">颁奖环节，感谢双方父母</h2>
+            <span class="stage-tag">由女朋友提出</span>
+            <img class="head-medal" src="http://img2.baidu.com/it/u=2897228880,1370283724&fm=253&fmt=auto&app=120&f=PNG?w=500&h=532" alt="荣誉奖章" loading="lazy">
+            <label class="tick"><input type="checkbox" data-tick="9"><span class="tick-box" aria-hidden="true"></span><span class="tick-txt">标记已进行</span></label>
+          </div>
+          <div class="script">
+            <p>戒指戴好了，喜事也就圆满了一大半。接下来还有一份特别的心意——这个环节是<strong class="hl">女朋友</strong>特意准备的，她想借着今天两家人的相聚，郑重地向双方父母道一声感谢。</p>
+            <p>下面，把这三份沉甸甸的敬意，颁给最可亲可敬的爸爸妈妈：</p>
+          </div>
+          <div class="awards">
+            <div class="award">
+              <span class="award-corner">AWARD</span>
+              <p class="award-to">亲爱的<b>罗女士</b></p>
+              <p class="award-text">为表彰您慈心宽厚，暖心护航，以大爱守护小家，福泽绵长，特授予</p>
+              <p class="award-title">【大爱无疆妈妈奖】</p>
+            </div>
+            <div class="award">
+              <span class="award-corner">AWARD</span>
+              <p class="award-to">亲爱的<b>苗先生</b></p>
+              <p class="award-text">为表彰您沉稳担当，默默托举，做儿女最安心坚实的后盾，特授予</p>
+              <p class="award-title">【坚强后盾爸爸奖】</p>
+            </div>
+            <div class="award">
+              <span class="award-corner">AWARD</span>
+              <p class="award-to">亲爱的<b>杨女士</b></p>
+              <p class="award-text">为表彰您善做军师，时时鼓劲，是我们永远的精神靠山，特授予</p>
+              <p class="award-title">【精神股东妈妈奖】</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stage" id="stage-10" data-stage="10">
+        <div class="stage-num" aria-hidden="true">十</div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <h2 class="stage-title">主持人结束语</h2>
+            <label class="tick"><input type="checkbox" data-tick="10"><span class="tick-box" aria-hidden="true"></span><span class="tick-txt">标记已进行</span></label>
+          </div>
+          <div class="script">
+            <p>戒指已经戴上了，祝福两位。请大家举起杯，<strong class="hl">订婚宴正式开始！</strong></p>
+          </div>
+        </div>
+      </article>
+
+    </main>
+  </div>
+
+  <section class="outro">
+    <div class="outro-bg" aria-hidden="true"></div>
+    <div class="outro-inner">
+      <p class="outro-latin">Best&nbsp;Wishes</p>
+      <p class="outro-title">订婚之喜</p>
+      <p class="outro-sub">燕先生 · 苗女士 · 2026.12.17</p>
+    </div>
+  </section>
+
+  <p class="foot">◆　◆　◆</p>
+</div>
+
+<script>
+(function () {
+  var ticks = Array.prototype.slice.call(document.querySelectorAll('[data-tick]'));
+  var stageEls = Array.prototype.slice.call(document.querySelectorAll('.stage'));
+  var navEls = Array.prototype.slice.call(document.querySelectorAll('.nav-item'));
+  var total = ticks.length;
+  var doneNum = document.getElementById('doneNum');
+  var doneBar = document.getElementById('doneBar');
+  var progBar = document.getElementById('progBar');
+
+  function render() {
+    var done = 0;
+    ticks.forEach(function (box) {
+      var id = box.getAttribute('data-tick');
+      var on = box.checked;
+      if (on) { done++; }
+      var card = document.querySelector('.stage[data-stage="' + id + '"]');
+      if (card) { card.classList.toggle('is-done', on); }
+      var txt = box.parentNode.querySelector('.tick-txt');
+      if (txt) { txt.textContent = on ? '已进行' : '标记已进行'; }
+      var nav = document.querySelector('.nav-item[data-nav="' + id + '"]');
+      if (nav) { nav.classList.toggle('is-done', on); }
+    });
+    if (doneNum) { doneNum.textContent = String(done); }
+    if (doneBar) { doneBar.style.width = (done / total * 100) + '%'; }
+    if (progBar) { progBar.setAttribute('aria-valuenow', String(done)); }
+  }
+
+  ticks.forEach(function (box) {
+    box.addEventListener('change', render);
+  });
+
+  var resetBtn = document.getElementById('resetBtn');
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      ticks.forEach(function (box) { box.checked = false; });
+      render();
+    });
+  }
+
+  var readingBtn = document.getElementById('readingBtn');
+  if (readingBtn) {
+    readingBtn.addEventListener('click', function () {
+      var on = document.body.classList.toggle('reading');
+      readingBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      readingBtn.textContent = on ? '退出宣读' : '宣读模式';
+    });
+  }
+
+  var printBtn = document.getElementById('printBtn');
+  if (printBtn) {
+    printBtn.addEventListener('click', function () { window.print(); });
+  }
+
+  navEls.forEach(function (item) {
+    item.addEventListener('click', function () {
+      navEls.forEach(function (n) {
+        n.classList.remove('is-active');
+        n.removeAttribute('aria-current');
+      });
+      item.classList.add('is-active');
+      item.setAttribute('aria-current', 'true');
+    });
+  });
+
+  if ('IntersectionObserver' in window && stageEls.length) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) { return; }
+        var id = entry.target.getAttribute('data-stage');
+        navEls.forEach(function (n) {
+          var hit = n.getAttribute('data-nav') === id;
+          n.classList.toggle('is-active', hit);
+          if (hit) { n.setAttribute('aria-current', 'true'); }
+          else { n.removeAttribute('aria-current'); }
+        });
+      });
+    }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+    stageEls.forEach(function (el) { observer.observe(el); });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
